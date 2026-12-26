@@ -1,5 +1,5 @@
 // Network first for the game's own files, so updates show up; saved copy when offline.
-const CACHE = "sjkc-quest-v1";
+const CACHE = "sjkc-quest-v2";
 const PREFIX = "sjkc-quest-";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 const CDN = /^https:\/\/(cdn\.tailwindcss\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)\//;
